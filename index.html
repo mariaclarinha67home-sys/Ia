@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d18" />
+  <title>Pedro + Julia | Sua IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">P<span>+</span>J</div>
+        <div><strong>Pedro + Julia</strong><small>INTELIGÊNCIA ARTIFICIAL</small></div>
+      </div>
+      <button class="new-chat" id="newChat"><span>＋</span> Nova conversa</button>
+      <div class="side-label">SUAS CONVERSAS</div>
+      <div id="history" class="history"><p class="empty-history">Suas conversas recentes aparecerão aqui.</p></div>
+      <div class="sidebar-bottom">
+        <div class="online-dot"></div><span>Assistente pronto para ajudar</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+        <div class="mobile-brand">P<span>+</span>J <b>Pedro + Julia</b></div>
+        <div class="top-pill"><span></span> IA online</div>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="hero-icon"><span>P</span><i>+</i><span>J</span></div>
+          <p class="eyebrow">SEU ASSISTENTE INTELIGENTE</p>
+          <h1>Olá! Somos a <em>Pedro + Julia.</em></h1>
+          <p class="welcome-copy">Sua criatividade não tem limites. Pergunte, explore ideias e transforme seus planos em realidade.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Me ajude a criar um plano de estudos."><span>✦</span><b>Organizar meus estudos</b><small>Monte um plano simples e eficiente</small></button>
+            <button class="suggestion" data-prompt="Me dê 5 ideias criativas para começar um projeto online."><span>↗</span><b>Ter ideias criativas</b><small>Encontre inspiração para projetos</small></button>
+            <button class="suggestion" data-prompt="Explique inteligência artificial de um jeito fácil."><span>⌘</span><b>Aprender algo novo</b><small>Entenda assuntos complicados</small></button>
+            <button class="suggestion" data-prompt="Escreva um texto profissional para divulgar meu negócio."><span>✎</span><b>Criar um texto</b><small>Escreva com clareza e confiança</small></button>
+          </div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+      </section>
+
+      <div class="composer-wrap">
+        <form id="chatForm" class="composer">
+          <textarea id="prompt" rows="1" placeholder="Envie uma mensagem para Pedro + Julia..." aria-label="Sua mensagem"></textarea>
+          <button id="sendBtn" class="send-btn" type="submit" aria-label="Enviar mensagem">➤</button>
+        </form>
+        <p class="disclaimer">Pedro + Julia pode cometer erros. Confira informações importantes.</p>
+      </div>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
